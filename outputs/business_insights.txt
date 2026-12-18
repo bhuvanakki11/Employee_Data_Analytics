@@ -1,0 +1,6 @@
+EMPLOYEE DATA ANALYTICS - BUSINESS INSIGHTS
+
+Highest average salary city: New York
+Lowest average salary city: Pennsylvania
+City with most employees: California
+Age and salary correlation: 0.076
